@@ -2,3 +2,5 @@
 
 - [Plugin config](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-config)
 - [Commands and permissions](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-commands-and-permissions)
+
+**Discord server** where you can suggest improvements to the plugin or report a bug - [click](https://discord.gg/ZEkU4R9ZYY)
