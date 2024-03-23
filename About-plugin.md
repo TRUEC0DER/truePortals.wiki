@@ -1,0 +1,4 @@
+**truePortals** - The plugin allows you to disable or enable portals to the end and to the bottom. In addition, it has the functionality of changing the player's destination when entering the portal. (For example, I entered a nether portal and found myself in the end)
+
+* Config
+* Commands
