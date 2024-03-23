@@ -16,4 +16,5 @@ destinations: # Change destination worlds (Nether - world_nether, End - world_th
     coords: [ 0, 0, 0, 0, 0 ] # Coordinates (X, Y, Z, Yaw, Pitch)
 works:
   players: true # Is plugin works on players
-  entities: true # Is plugin works on other entities```
+  entities: true # Is plugin works on other entities
+```
