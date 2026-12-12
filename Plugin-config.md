@@ -1,26 +1,34 @@
-## Plugin config
+## Install
+
+1. Stop your Paper server and put the truePortals `.jar` file in `plugins/`.
+2. Start the server and run `/tportals info`. You should see `nether` and `end`.
+
+## Choose a file
+
+All files are in `plugins/truePortals/`.
+
+| To change… | Edit |
+| --- | --- |
+| Plugin settings | `config.yml` |
+| [Nether and End portals](https://github.com/TRUEC0DER/truePortals/wiki/Portal-presets) | `portal/nether.yml` or `portal/end.yml` |
+| [A custom portal](https://github.com/TRUEC0DER/truePortals/wiki/Region-portals) | Create `portal/gate.yml` |
+| [Command messages](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-messages) | `messages/lang_en.yml` or `messages/lang_ru.yml` |
+
+Save your changes and run `/tportals reload`. If the plugin reports an error, the previous settings stay active.
+
+## config.yml
 
 ```yaml
-locale: en # Supports locales: en / ru
+locale: en          # en for English, ru for Russian
 update:
-  check: true # Send notifications in console if it detects new version
-  auto: false # Plugin auto-update. Don't enable on Windows servers!
-portals:
-  end: true # Is end portals entering enabled
-  nether: true # Is nether portals entering enabled
-activation:
-  end: true # Is end portals activation enabled
-  nether: true # Is nether portals activation enabled
-destinations: # Change destination worlds (Nether - world_nether, End - world_the_end, Overworld - world)
-  end:
-    enabled: false # Is change destination world enabled
-    world: world_nether # Destination world
-    coords: [ 0, 0, 0, 0, 0 ] # Coordinates (X, Y, Z, Yaw, Pitch)
-  nether:
-    enabled: false # Is change destination world enabled
-    world: world_the_end # Destination world
-    coords: [ 0, 0, 0, 0, 0 ] # Coordinates (X, Y, Z, Yaw, Pitch)
+  check: true       # Check for updates at startup
+  auto: false       # Download updates for the next restart if checks are on
 works:
-  players: true # Is plugin works on players
-  entities: true # Is plugin works on other entities
+  players: true     # Apply entry rules to players
+  entities: true    # Apply Nether and End entry rules to mobs and items
 ```
+
+Keep `works.players` set to `true` to [block portal travel](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-commands-and-permissions). Setting it to `false` makes players skip entry rules.
+
+**Upgrading?** The old `portals`, `activation` and `destinations` settings are ignored. In each portal file, use `deny-entry` to block travel, `deny-activate` to block activation and `redirect` to change the destination.
+````
