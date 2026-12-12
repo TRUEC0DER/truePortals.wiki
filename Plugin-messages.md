@@ -1,123 +1,30 @@
-## Plugin messages
+## Change the language
+
+Set `locale: en` for English or `locale: ru` for Russian in `plugins/truePortals/config.yml`. Run `/tportals reload`.
+
+## Edit command messages
+
+Open `messages/lang_en.yml` or `messages/lang_ru.yml` inside `plugins/truePortals/`.
+
+| To change… | Find |
+| --- | --- |
+| Help text | `command-help` |
+| Group status labels | `preset-commands` |
+| Layout of `/tportals info` | `preset-info` |
+| Permission errors | `not-perms` |
+| Reload confirmation | `reload.info` |
+
+For example, to show “On” and “Off”, edit these two lines under `preset-commands`.
 
 ```yaml
-not-perms: <#A55AE3>| <red>You don't have permissions to use this command # When player don't have perms to use plugin commands
-need-correct-args: <#A55AE3>| <red>Need more or correct args to use this command # When need more or correct args
-only-player: <#A55AE3>| <red>This command can use only players # When command only for players use not player
-update:
-  notify:
-    # Information about update
-    info: |-
-      <#A55AE3>|
-      <#A55AE3>| truePortals » <white>Update detected!
-      <#A55AE3>|
-      <#A55AE3>| Current version » <white>%current_version%
-      <#A55AE3>| New version » <white>%new_version%
-      <#A55AE3>| Link » <white>%url%
-      <#A55AE3>|
-      <#A55AE3>| %version_info%
-      <#A55AE3>|
-    # When an error occurred while get update information
-    failed: |-
-      <#A55AE3>|
-      <#A55AE3>| truePortals » <red>Failed to check for updates
-      <#A55AE3>|
-  version:
-    info:
-      line: <#A55AE3>| » <white>%version_info_line% # Version details information line
-  action:
-    # When the plugin was successfully updated
-    info: |-
-      <#A55AE3>|
-      <#A55AE3>| truePortals » <white>Plugin updated! Restart the server to apply the update
-      <#A55AE3>|
-    # When an error occurred while plugin update
-    failed: |-
-      <#A55AE3>|
-      <#A55AE3>| truePortals » <red>Failed to update plugin
-      <#A55AE3>|
-help:
-  # Plugin help message
-  info: |-
-    <#A55AE3>|
-    <#A55AE3>| » Plugin commands
-    <#A55AE3>|
-    <#A55AE3>| <white>/tportals status <end | nether> <enable | disable> » <#A55AE3>Change the portals status
-    <#A55AE3>| <white>/tportals destination <end | nether> <spawn> » <#A55AE3>Teleport to destination spawn
-    <#A55AE3>| <white>/tportals destination <end | nether> <setspawn> » <#A55AE3>Change destination spawn
-    <#A55AE3>| <white>/tportals destination <end | nether> <enable | disable> » <#A55AE3>Switch destination change status
-    <#A55AE3>| <white>/tportals reload » <#A55AE3>Reload plugin
-    <#A55AE3>|
-status:
-  info:
-    # Info about portals statuses
-    info: |-
-      <#A55AE3>|
-      <#A55AE3>| » Portals status
-      <#A55AE3>|
-      <#A55AE3>| <white>End-portals » %end_portal_status%
-      <#A55AE3>| <white>Nether-portals » %nether_portal_status%
-      <#A55AE3>|
-      <#A55AE3>| » Activation status
-      <#A55AE3>|
-      <#A55AE3>| <white>End-portals » %end_activation_status%
-      <#A55AE3>| <white>Nether-portals » %nether_activation_status%
-      <#A55AE3>|
-      <#A55AE3>| » Destination status
-      <#A55AE3>|
-      <#A55AE3>| <white>End-portals » %end_destination_status%
-      <#A55AE3>| <white>Nether-portals » %nether_destination_status%
-      <#A55AE3>|
-    states:
-      - <red>disabled # Disabled placeholder
-      - <green>enabled # Enabled placeholder
-  change:
-    info: <#A55AE3>| You %portal_status% %portal_name% <white>portals # Changed portal status message
-    portals:
-      - <#A55AE3>end # End placeholder
-      - <#D5352B>nether # Nether placeholder
-    states:
-      - <red>disabled # Disabled placeholder
-      - <green>enabled # Enabled placeholder
-  can-not-use: # Message when player don't have permission to use disabled portal
-    end:
-      title: <#A55AE3>End <white>portals are disabled # Title (Make an empty string ("") if you don't need)
-      subtitle: <red>You can't use them # Subtitle (Make an empty string ("") if you don't need)
-    nether:
-      title: <#D5352B>Nether <white>portals are disabled # Title (Make an empty string ("") if you don't need)
-      subtitle: <red>You can't use them # Subtitle (Make an empty string ("") if you don't need)
-activation:
-  change:
-    info: <#A55AE3>| <white>You %activation_status% <white>change the activation for %portal_name% <white>portals # Changed portal activation possibility
-    portals:
-      - <#A55AE3>end # End placeholder
-      - <#D5352B>nether # Nether placeholder
-    states:
-      - <red>disabled # Disabled placeholder
-      - <green>enabled # Enabled placeholder
-destination:
-  change:
-    info: <#A55AE3>| <white>You %destination_status% <white>change the destinations for %portal_name% <white>portals # Changed portal status message
-    portals:
-      - <#A55AE3>end # End placeholder
-      - <#D5352B>nether # Nether placeholder
-    states:
-      - <red>disabled # Disabled placeholder
-      - <green>enabled # Enabled placeholder
-  setspawn:
-    # Change the destination coords
-    info: |-
-      <#A55AE3>|
-      <#A55AE3>| » Change portals destination
-      <#A55AE3>|
-      <#A55AE3>| <white>You set the %portal_name% <white>portals spawn point
-      <#A55AE3>| <white>World » <#A55AE3>%world_name%
-      <#A55AE3>| <white>X » <#A55AE3>%coords_x% | <white>Y » <#A55AE3>%coords_y% | <white>Z » <#A55AE3>%coords_z%
-      <#A55AE3>| <white>Yaw » <#A55AE3>%coords_yaw% | <white>Pitch » <#A55AE3>%coords_pitch%
-      <#A55AE3>|
-    portals:
-      - <#A55AE3>end # End placeholder
-      - <#D5352B>nether # Nether placeholder
-reload:
-  info: <#A55AE3>| <green>Plugin reloaded! # Plugin reload message
+preset-commands:
+  enabled: '<#9BC8AD>On'
+  disabled: '<red>Off'
 ```
+
+Keep names like `%group%` and `%status%` intact. Save, run `/tportals reload` and check `/tportals info`.
+
+## Edit a portal’s welcome message
+
+Open the portal’s own `.yml` file in `portal/`. Change the text in [`message` or `title`](https://github.com/TRUEC0DER/truePortals/wiki/Instructions#send-a-message-or-show-a-title) and reload. These messages stay in the language you write them in.
+````
