@@ -1,7 +1,15 @@
-**truePortals** - The plugin allows you to disable or enable portals to the end and to the bottom. In addition, it has the functionality of changing the player's destination when entering the portal. (For example, I entered a nether portal and found myself in the end)
+**truePortals** lets you close Nether and End portals, change where they lead or turn a doorway into a portal.
 
-- [Plugin config](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-config)
-- [Plugin messages](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-messages)
-- [Commands and permissions](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-commands-and-permissions)
+Portals work as usual until you change a setting. Run `/tportals info` to see what’s enabled.
 
-**Discord server** where you can suggest improvements to the plugin or report a bug - [click](https://discord.gg/ZEkU4R9ZYY)
+## What do you want to do?
+
+- [Install truePortals](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-config)
+- [Close or reopen portals](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-commands-and-permissions)
+- [Change where a portal leads](https://github.com/TRUEC0DER/truePortals/wiki/Portal-presets)
+- [Build a portal with a particle outline](https://github.com/TRUEC0DER/truePortals/wiki/Region-portals)
+- [Show a title or run a command](https://github.com/TRUEC0DER/truePortals/wiki/Instructions)
+- [Add a player’s name to a message](https://github.com/TRUEC0DER/truePortals/wiki/Placeholders)
+- [Change the language or edit messages](https://github.com/TRUEC0DER/truePortals/wiki/Plugin-messages)
+
+[Report a bug](https://github.com/TRUEC0DER/truePortals/issues) · [Discord](https://discord.gg/ZEkU4R9ZYY)
